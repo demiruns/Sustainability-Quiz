@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+}
+p{
+    font-weight: bold;
+}
+button{
+    background-color: lightcyan;
+}
+div{
+    padding-top: 2vh;
+}
